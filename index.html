@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>JaneShares — Homeschool Planning Made Simple</title>
+		<meta
+			name="description"
+			content="JaneShares helps homeschooling moms create structured, peaceful, and productive learning days with a simple drag-and-drop scheduler."
+		/>
+
+		<link rel="stylesheet" href="styles.css" />
+		<link
+			rel="icon"
+			href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%23fffaf5' d='M4 7.5C4 6.67 4.67 6 5.5 6H14c2.3 0 4.35.96 5.82 2.5C21.29 6.96 23.35 6 25.64 6H26.5c.83 0 1.5.67 1.5 1.5v17c0 .83-.67 1.5-1.5 1.5h-.86c-2.02 0-3.96.8-5.39 2.23a.6.6 0 0 1-.85 0C17.96 26.8 16.02 26 14 26H5.5c-.83 0-1.5-.67-1.5-1.5v-17Z'/><path fill='none' stroke='%231a1a1a' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round' d='M16 9.5c-1.4-1.67-3.47-2.5-6.2-2.5H5.8v17h4c2.73 0 4.8.83 6.2 2.5m0-17c1.4-1.67 3.47-2.5 6.2-2.5h4v17h-4c-2.73 0-4.8.83-6.2 2.5M16 9v17'/></svg>"
+		/>
+	</head>
+	<body>
+		<div class="announcement-bar" id="announcementBar" aria-label="Site status announcement">
+			<div class="announcement-bar__viewport">
+				<div class="announcement-bar__track">
+					<span>JaneShares is still under construction, but something gentle and beautiful is on the way.</span>
+					<span>JaneShares is still under construction, but something gentle and beautiful is on the way.</span>
+					<span>JaneShares is still under construction, but something gentle and beautiful is on the way.</span>
+					<span>JaneShares is still under construction, but something gentle and beautiful is on the way.</span>
+				</div>
+			</div>
+		</div>
+		<!-- ===== NAVBAR ===== -->
+		<nav class="navbar" id="navbar">
+			<div class="container navbar__inner">
+				<a href="#" class="navbar__logo" aria-label="JaneShares Home">
+					<img src="images/janeshares_logo_v2.svg" alt="JaneShares logo" class="logo-img" height="70" />
+				</a>
+				<ul class="navbar__links">
+					<li><a href="#features">Features</a></li>
+					<li><a href="#coming-soon">Coming Soon</a></li>
+					<li><a href="#about">About</a></li>
+				</ul>
+				<a href="#final-cta" class="btn btn--primary btn--sm navbar__cta">Get Early Access</a>
+				<button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+			</div>
+			<!-- Mobile menu -->
+			<div class="navbar__mobile" id="mobileMenu">
+				<ul>
+					<li><a href="#features">Features</a></li>
+					<li><a href="#coming-soon">Coming Soon</a></li>
+					<li><a href="#about">About</a></li>
+					<li><a href="#final-cta" class="btn btn--primary btn--sm">Get Early Access</a></li>
+				</ul>
+			</div>
+		</nav>
+
+		<!-- ===== BOOK SPOTLIGHT ===== -->
+		<section class="book-spotlight" id="book-spotlight">
+			<div class="container">
+				<div class="book-spotlight__panel">
+					<div class="book-spotlight__visual fade-in">
+						<div class="book-spotlight__deck">
+							<div class="book-spotlight__page book-spotlight__page--one" aria-hidden="true">
+								<img src="images/book_content_1.PNG" alt="" class="book-spotlight__page-image" />
+							</div>
+							<div class="book-spotlight__page book-spotlight__page--two" aria-hidden="true">
+								<img src="images/book_content_2.PNG" alt="" class="book-spotlight__page-image" />
+							</div>
+							<div class="book-spotlight__frame">
+								<img src="images/DreamBigLikeThem.PNG" alt="Dream Big Like Them book cover" class="book-spotlight__image" />
+							</div>
+						</div>
+					</div>
+					<div class="book-spotlight__content fade-in fade-in--delay">
+						<span class="section-label">NEW BOOK</span>
+						<h2 class="section-title book-spotlight__title">Meet <em>Dream Big Like Them</em></h2>
+						<p class="book-spotlight__lead">
+							A gentle read-aloud and copywork companion filled with inspiring stories about amazing men and women from long ago and today.
+						</p>
+						<p class="book-spotlight__text">
+							Each person in this book was once a child who learned, dreamed, and grew. Some loved books, some loved numbers, and some loved
+							helping others.
+						</p>
+						<p class="book-spotlight__text">
+							As children read, they can color, trace, and copy beautiful words at their own pace, turning every page into a calm, creative
+							moment.
+						</p>
+						<p class="book-spotlight__closing">May these stories help your child grow brave, kind, and curious every day.</p>
+						<div class="book-spotlight__actions">
+							<button type="button" class="btn btn--primary book-spotlight__cart-btn" id="bookCartButton">Add to Cart</button>
+							<div class="book-spotlight__hearts" id="bookCartHearts" aria-hidden="true"></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ===== HERO ===== -->
+		<section class="hero" id="hero">
+			<div class="container hero__inner">
+				<div class="hero__content fade-in">
+					<span class="hero__badge">✨ Built by a homeschool mom, for homeschool moms</span>
+					<h1 class="hero__title">Homeschool Planning <br /><em>Made Simple.</em></h1>
+					<p class="hero__subtitle">Plan your child's day in 5 minutes — without complicated tools.</p>
+					<p class="hero__text">
+						JaneShares helps homeschooling moms create structured, peaceful, and productive learning days with a simple drag-and-drop
+						scheduler.
+					</p>
+					<form class="hero__form" id="heroForm">
+						<div class="form-group">
+							<input type="email" placeholder="Your email address" required aria-label="Email address" />
+							<button type="submit" class="btn btn--primary">Get Early Access</button>
+						</div>
+						<p class="hero__microcopy">Join the waitlist and be the first to try JaneShares.</p>
+						<p class="hero__trust">🔒 No spam. Just updates and early access perks.</p>
+					</form>
+				</div>
+				<div class="hero__visual fade-in fade-in--delay">
+					<!-- Inline SVG mockup of the scheduler UI -->
+					<div class="mockup">
+						<div class="mockup__window">
+							<div class="mockup__topbar">
+								<div class="mockup__dots">
+									<span style="background: #f9a8a8"></span>
+									<span style="background: #fbd28b"></span>
+									<span style="background: #a8d5a2"></span>
+								</div>
+								<span class="mockup__title">JaneShares Scheduler</span>
+								<span class="mockup__date">📅 Monday, Sept 8</span>
+							</div>
+							<div class="mockup__body">
+								<div class="mockup__sidebar">
+									<div class="mockup__sidebar-title">Subjects</div>
+									<div class="mockup__tag" style="--tag-color: #e8d5f5">🧠 Math</div>
+									<div class="mockup__tag" style="--tag-color: #d4edda">📖 Reading</div>
+									<div class="mockup__tag" style="--tag-color: #fde8d0">🎨 Art</div>
+									<div class="mockup__tag" style="--tag-color: #d0e8fd">🔬 Science</div>
+									<div class="mockup__tag" style="--tag-color: #f5e6d0">✏️ Writing</div>
+								</div>
+								<div class="mockup__schedule">
+									<div class="mockup__time-block" style="--block-color: #e8d5f5; --block-height: 64px">
+										<span class="mockup__time">8:00 AM</span>
+										<span class="mockup__label">🧠 Math — Addition Practice</span>
+									</div>
+									<div class="mockup__time-block" style="--block-color: #d4edda; --block-height: 80px">
+										<span class="mockup__time">9:00 AM</span>
+										<span class="mockup__label">📖 Reading — Charlotte's Web Ch.3</span>
+									</div>
+									<div class="mockup__time-block mockup__time-block--break" style="--block-height: 36px">
+										<span class="mockup__label">☀️ Snack Break</span>
+									</div>
+									<div class="mockup__time-block" style="--block-color: #fde8d0; --block-height: 64px">
+										<span class="mockup__time">10:30 AM</span>
+										<span class="mockup__label">🎨 Art — Watercolor Flowers</span>
+									</div>
+									<div class="mockup__time-block" style="--block-color: #d0e8fd; --block-height: 64px">
+										<span class="mockup__time">11:30 AM</span>
+										<span class="mockup__label">🔬 Science — Plant Life Cycle</span>
+									</div>
+									<div class="mockup__time-block" style="--block-color: #f5e6d0; --block-height: 52px">
+										<span class="mockup__time">12:30 PM</span>
+										<span class="mockup__label">✏️ Writing — Journal Prompt</span>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="mockup__glow"></div>
+					</div>
+				</div>
+			</div>
+			<!-- Decorative wave -->
+			<div class="hero__wave">
+				<svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+					<path d="M0 40C240 80 480 0 720 40C960 80 1200 0 1440 40V80H0V40Z" fill="#ffffff" />
+				</svg>
+			</div>
+		</section>
+
+		<!-- ===== PROBLEM ===== -->
+		<section class="problem" id="problem">
+			<div class="container">
+				<span class="section-label fade-in">THE PROBLEM</span>
+				<h2 class="section-title fade-in">Tired of Complicated <em>Planning Tools?</em></h2>
+				<div class="problem__grid">
+					<div class="problem__card fade-in">
+						<div class="problem__icon">😵‍💫</div>
+						<h3>Too many buttons</h3>
+						<p>Dashboards overloaded with features you'll never use — none designed for a homeschool day.</p>
+					</div>
+					<div class="problem__card fade-in">
+						<div class="problem__icon">🤯</div>
+						<h3>Too confusing to set up</h3>
+						<p>Hours watching tutorials just to create a simple weekly schedule? No thanks.</p>
+					</div>
+					<div class="problem__card fade-in">
+						<div class="problem__icon">🚫</div>
+						<h3>Not built for homeschool moms</h3>
+						<p>Generic tools weren't made for lessons, snack breaks, and read-aloud time.</p>
+					</div>
+				</div>
+				<p class="problem__summary fade-in">
+					Most productivity tools are built for tech users — <strong>not busy moms managing a homeschool day.</strong>
+				</p>
+			</div>
+		</section>
+
+		<!-- ===== SOLUTION / FEATURES ===== -->
+		<section class="features" id="features">
+			<div class="container">
+				<span class="section-label fade-in">THE SOLUTION</span>
+				<h2 class="section-title fade-in">Meet the JaneShares <em>Scheduler</em></h2>
+				<div class="features__inner">
+					<div class="features__visual fade-in">
+						<!-- Second mockup — simpler view -->
+						<div class="feature-mockup">
+							<div class="feature-mockup__card">
+								<div class="feature-mockup__header">
+									<span>🗓️ Weekly Planner</span>
+									<span class="feature-mockup__badge">Drag & Drop</span>
+								</div>
+								<div class="feature-mockup__days">
+									<div class="feature-mockup__day feature-mockup__day--active">Mon</div>
+									<div class="feature-mockup__day">Tue</div>
+									<div class="feature-mockup__day">Wed</div>
+									<div class="feature-mockup__day">Thu</div>
+									<div class="feature-mockup__day">Fri</div>
+								</div>
+								<div class="feature-mockup__blocks">
+									<div class="feature-mockup__block" style="background: #e8d5f5"><span>🧠 Math</span><span>8:00 – 9:00</span></div>
+									<div class="feature-mockup__block" style="background: #d4edda"><span>📖 Reading</span><span>9:00 – 10:00</span></div>
+									<div class="feature-mockup__block" style="background: #fde8d0"><span>🎨 Art</span><span>10:30 – 11:30</span></div>
+									<div class="feature-mockup__block" style="background: #d0e8fd"><span>🔬 Science</span><span>11:30 – 12:30</span></div>
+								</div>
+								<div class="feature-mockup__footer">
+									<span>✅ Recurring weekly — auto-repeats</span>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="features__list fade-in">
+						<div class="feature-item">
+							<div class="feature-item__check">✔</div>
+							<div>
+								<h4>Drag-and-drop daily schedule</h4>
+								<p>Build your day in minutes, just drag subjects into time slots.</p>
+							</div>
+						</div>
+						<div class="feature-item">
+							<div class="feature-item__check">✔</div>
+							<div>
+								<h4>Pre-built homeschool templates</h4>
+								<p>Start with ready-made schedules and customize as you go.</p>
+							</div>
+						</div>
+						<div class="feature-item">
+							<div class="feature-item__check">✔</div>
+							<div>
+								<h4>Color-coded subjects</h4>
+								<p>Instantly see your day at a glance with beautiful color coding.</p>
+							</div>
+						</div>
+						<div class="feature-item">
+							<div class="feature-item__check">✔</div>
+							<div>
+								<h4>Recurring weekly plans</h4>
+								<p>Set it once and let JaneShares repeat your week automatically.</p>
+							</div>
+						</div>
+						<div class="feature-item">
+							<div class="feature-item__check">✔</div>
+							<div>
+								<h4>Kid-friendly daily view</h4>
+								<p>A simple view your kids can follow on their own — building independence.</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ===== COMING SOON ===== -->
+		<section class="coming-soon" id="coming-soon">
+			<div class="container">
+				<span class="section-label fade-in">WHAT'S NEXT</span>
+				<h2 class="section-title fade-in">More Tools for Homeschool Families — <em>Coming Soon</em></h2>
+				<div class="coming-soon__grid">
+					<div class="coming-soon__card fade-in">
+						<div class="coming-soon__icon">📚</div>
+						<h3>Printable Creator</h3>
+						<p>Generate beautiful worksheets, checklists, and planners you can print at home.</p>
+					</div>
+					<div class="coming-soon__card fade-in">
+						<div class="coming-soon__icon">🎧</div>
+						<h3>Book Summaries with Audio</h3>
+						<p>Quick audio summaries of popular homeschool books for busy moms on the go.</p>
+					</div>
+					<div class="coming-soon__card fade-in">
+						<div class="coming-soon__icon">🧠</div>
+						<h3>Mini Math Games</h3>
+						<p>Fun, bite-sized math games that make practice feel like play.</p>
+					</div>
+					<div class="coming-soon__card fade-in">
+						<div class="coming-soon__icon">🗂</div>
+						<h3>Progress Tracking Dashboard</h3>
+						<p>See how your kids are progressing across subjects at a glance.</p>
+					</div>
+					<div class="coming-soon__card fade-in">
+						<div class="coming-soon__icon">📝</div>
+						<h3>Flashcard Builder</h3>
+						<p>Create custom flashcards for any subject — with spaced repetition built in.</p>
+					</div>
+				</div>
+				<p class="coming-soon__note fade-in">JaneShares is growing into a <strong>complete homeschool productivity system.</strong></p>
+			</div>
+		</section>
+
+		<!-- ===== SOCIAL PROOF ===== -->
+		<section class="social-proof" id="about">
+			<div class="container">
+				<span class="section-label fade-in">OUR STORY</span>
+				<h2 class="section-title fade-in">Built from a Real <em>Homeschool System</em></h2>
+				<div class="social-proof__content fade-in">
+					<div class="social-proof__quote">
+						<p>
+							Inspired by the daily homeschool routines shared in the JaneShares community — now becoming a simple tool any mom can use.
+						</p>
+						<p class="social-proof__author">— The JaneShares Team 🌿</p>
+					</div>
+					<div class="social-proof__testimonials">
+						<div class="testimonial-placeholder">
+							<div class="testimonial-placeholder__avatar">👩‍👧‍👦</div>
+							<div>
+								<p class="testimonial-placeholder__text">
+									"I spend so much time planning and not enough time actually teaching. I need something simpler."
+								</p>
+								<p class="testimonial-placeholder__name">— Every homeschool mom, ever</p>
+							</div>
+						</div>
+						<div class="testimonial-placeholder">
+							<div class="testimonial-placeholder__avatar">💛</div>
+							<div>
+								<p class="testimonial-placeholder__text">
+									"JaneShares gets it. It feels like it was made by someone who actually homeschools."
+								</p>
+								<p class="testimonial-placeholder__name">— Beta Tester (testimonials coming soon)</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- ===== FINAL CTA ===== -->
+		<section class="final-cta" id="final-cta">
+			<div class="container">
+				<div class="final-cta__inner fade-in">
+					<h2 class="final-cta__title">Be Part of the First <em>JaneShares Families</em></h2>
+					<p class="final-cta__subtitle">Get early access, exclusive updates, and launch perks.</p>
+					<form class="final-cta__form" id="finalForm">
+						<div class="form-group">
+							<input type="email" placeholder="Your email address" required aria-label="Email address" />
+							<button type="submit" class="btn btn--primary">Join the Waitlist</button>
+						</div>
+					</form>
+					<p class="final-cta__note">⚡ Limited early access spots available.</p>
+				</div>
+			</div>
+		</section>
+
+		<!-- ===== FOOTER ===== -->
+		<footer class="footer">
+			<div class="container footer__inner">
+				<div class="footer__brand">
+					<a href="#" class="navbar__logo" aria-label="JaneShares Home">
+						<img src="images/janeshares_logo_v2.svg" alt="JaneShares logo" class="logo-img" height="70" />
+					</a>
+					<p>A simple homeschool scheduler built by a real homeschool mom.</p>
+				</div>
+				<div class="footer__links">
+					<a href="#">Privacy</a>
+					<a href="#">Terms</a>
+					<a href="mailto:hello@janeshares.com">Contact</a>
+				</div>
+				<p class="footer__copy">&copy; 2026 JaneShares. Made with 💛 for homeschool families.</p>
+			</div>
+		</footer>
+
+		<div class="site-toast" id="siteToast" role="status" aria-live="polite"></div>
+
+		<script src="script.js"></script>
+	</body>
+</html>
